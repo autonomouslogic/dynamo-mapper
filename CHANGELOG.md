@@ -1,5 +1,10 @@
 Dynamo Mapper Changelog
 
+## <small>3.0.5 (2026-12-07)</small>
+
+* fix(deps): update all non-major dependencies (#192) ([b207c9e](https://github.com/autonomouslogic/dynamo-mapper/commit/b207c9e)), closes [#192](https://github.com/autonomouslogic/dynamo-mapper/issues/192)
+* chore(deps): update plugin com.diffplug.spotless to v8.11.0 (#191) ([d44995c](https://github.com/autonomouslogic/dynamo-mapper/commit/d44995c)), closes [#191](https://github.com/autonomouslogic/dynamo-mapper/issues/191)
+
 ## [3.0.4](https://github.com/autonomouslogic/dynamo-mapper/compare/3.0.3...3.0.4) (2026-11-02)
 
 
